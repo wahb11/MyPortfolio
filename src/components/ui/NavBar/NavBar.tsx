@@ -67,7 +67,7 @@ export const NavBar = () => {
                             rel="noopener noreferrer"
                             whileHover={{ y: -2 }}
                             whileTap={{ scale: 0.9 }}
-                            className={`w-6 mx-3 ${href == "https://www.linkedin.com/in/junaid-ali-bhatti-34b680243/" ? "bg-light" : ""} `}
+                            className={`w-6 mx-3 ${href == "https://www.linkedin.com/in/muhammad-wahb-usman-b89a25355/" ? "bg-light" : ""} `}
                         >
                             {Icon}
                         </motion.a>
@@ -118,8 +118,8 @@ export const NavBar = () => {
                                 rel="noopener noreferrer"
                                 whileHover={{ y: -2 }}
                                 whileTap={{ scale: 0.9 }}
-                                className={`w-6 sm:mr-3 mx-1 ${href == "https://www.linkedin.com/in/junaid-ali-bhatti-34b680243/" ? "bg-light" : ""} 
-                                ${href == "https://github.com/junaid-1013" ? "rounded-full bg-light dark:bg-dark" : ""}`}
+                                className={`w-6 sm:mr-3 mx-1 ${href == "https://www.linkedin.com/in/muhammad-wahb-usman-b89a25355/" ? "bg-light" : ""} 
+                                ${href == "https://github.com/wahb11" ? "rounded-full bg-light dark:bg-dark" : ""}`}
                             >
                                 {Icon}
                             </motion.a>

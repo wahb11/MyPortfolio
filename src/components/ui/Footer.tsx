@@ -13,12 +13,12 @@ export const Footer = () => {
                     </span>
                     by&nbsp;
                     <Link
-                        href="https://www.instagram.com/junaid.ali1014/"
+                        href="https://github.com/wahb11"
                         className="underline underline-offset-2"
                         target={"_blank"}
                         rel="noopener noreferrer"
                     >
-                        Junaid Ali Bhatti
+                        Muhammad Wahb Usman
                     </Link>
                 </div>
             </Layout>

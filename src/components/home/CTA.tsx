@@ -58,7 +58,7 @@ export const CTA = () => {
                                 <LuExternalLink size={20} />
                             </Link>
                             <Link
-                                href="mailto:junaid.ali101452@gmail.com"
+                                href="mailto:Wahbusman@gmail.com"
                                 target={"_blank"}
                                 rel="noopener noreferrer"
                                 className="ml-4 md:text-lg font-medium underline capitalize text-dark dark:text-light text-base"

@@ -33,8 +33,8 @@ export const Projects = () => {
                 <div className="grid grid-cols-12 xl:gap-x-24 gap-y-24 lg:gap-x-16 md:gap-x-8 sm:gap-y-20 gap-x-0 
                 xl:px-16 lg:px-12 md:px-10 sm:px-8 px-0">
                     {FEATURED_PROJECTS.map(
-                        ({ github, img, link, summary, title, tech }, i) => (
-                            <motion.div key={link + i} className="col-span-12"
+                        ({ github, summary, title, tech }, i) => (
+                            <motion.div key={github + i} className="col-span-12"
                                 variants={fadeInAnimationVariants}
                                 initial="initial"
                                 whileInView="animate"
@@ -45,9 +45,7 @@ export const Projects = () => {
                             >
                                 <FeaturedProjects
                                     title={title}
-                                    img={img}
                                     summary={summary}
-                                    link={link}
                                     github={github}
                                     tech={tech}
                                     index={i}
