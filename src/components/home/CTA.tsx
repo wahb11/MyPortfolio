@@ -21,7 +21,7 @@ export const CTA = () => {
                             src="/images/profile/developer-pic.png"
                             width={70}
                             height={100}
-                            alt="Junaid"
+                            alt="Wahb"
                             className="w-full h-auto rounded-full md:hidden inline-block lg:inline-block"
                             priority
                             sizes="(max-width: 768px) 100vw,(max-width:1200px) 50vw, 50vw"
@@ -33,17 +33,17 @@ export const CTA = () => {
                             className="!text-left !font-medium sm:!text-base !text-sm"
                         />
                         <AnimatedText
-                            text="Junaid Ali"
+                            text="Muhammad Wahb"
                             className="xl:!text-6xl lg:!text-left lg:!text-5xl !text-center md:!text-6xl sm:!text-5xl !text-4xl"
                         />
                         <p className="my-4 md:text-base font-medium sm:text-sm text-xs text-justify">
-                            I am a Computer Scientist with over 3 years of experience in various domains.
-                            My expertise includes web and mobile app development, Machine Learning, AI, and computer vision.
-                            I have also contributed to research projects.
+                            Passionate Full Stack Web Developer with 2+ years of experience building scalable web apps and AI-powered solutions.
+                            Skilled in React, Flutter, and full-stack development, with hands-on experience integrating AI and machine learning
+                            technologies to create intelligent, data-driven applications.
                         </p>
                         <div className="flex items-center lg:self-start mt-2 self-center">
                             <Link
-                                href="/Junaid's Resume.pdf"
+                                href="/Wahb.pdf"
                                 target={"_blank"}
                                 rel="noopener noreferrer"
                                 className="flex items-center bg-dark text-light md:p-2.5 md:px-6 

@@ -10,8 +10,8 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Junaid Ali Bhatti",
-  description: "Software Developer",
+  title: "Muhammad Wahb",
+  description: "Full Stack Web Developer | AI Enthusiast",
 };
 
 export default function RootLayout({

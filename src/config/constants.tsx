@@ -5,11 +5,11 @@ import { LuGraduationCap } from "react-icons/lu";
 import { ExperienceProps, SocialLinksType } from "./types";
 export const FEATURED_PROJECTS = [
   {
-    title: "Crop Sight",
+    title: "Drowsiness Detection System(AlertMate)",
     summary:
-      "Crop Sight optimizes crop monitoring, improves yields, and minimizes seed and fertilizer expenses through precision farming, satellite data, machine learning.",
-    github: "https://github.com/wahb11",
-    tech: ["NextJs", "Django", "Python", "GEE", "Typescript", "JavaScript"],
+      "An AI-powered real-time drowsiness detection system that monitors driver alertness using computer vision and deep learning. Detects eye closure and head movements to trigger alerts and prevent accidents.",
+    github: "https://github.com/wahb11/AlertMate-F",
+    tech: ["Python", "OpenCV", "Hugging Face", "TensorFlow", "Deep Learning"],
   },
   {
     title: "Fear Insight",
