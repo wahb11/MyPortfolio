@@ -12,11 +12,11 @@ export const FEATURED_PROJECTS = [
     tech: ["NextJs", "Django", "Python", "GEE", "Typescript", "JavaScript"],
   },
   {
-    title: "NFT Arena",
+    title: "Fear Insight",
     summary:
-      "An NFT marketplace built with Nextjs & Ethereum, empowering creators & collectors in the digital renaissance.",
-    github: "https://github.com/wahb11/NFT-Arena",
-    tech: ["NextJs", "Typescript", "Metamask", "Ethereum", "Cloudinary", "IPFS"],
+      "Unlock Hidden Fears, Drive Data-Driven Insights. A full-stack web application built with React and Supabase, featuring data-driven insights, secure payments via Stripe, and a modern UI with TypeScript and Zod validation.",
+    github: "https://github.com/wahb11/fear-insight",
+    tech: ["React", "TypeScript", "Supabase", "Stripe", "Python", "PostCSS"],
   },
   {
     title: "Weather App",
@@ -26,11 +26,11 @@ export const FEATURED_PROJECTS = [
     tech: ["React Native", "Expo", "TypeScript", "OpenWeatherMap API"],
   },
   {
-    title: "TEDx COMSATS",
+    title: "AI Website Assistant",
     summary:
-      "TEDxCOMSATS, built with NEXT.js 14 and TypeScript! This website brings the magic of TED Talks to Lahore, Pakistan, hosting inspiring speakers and sparking ideas worth spreading.",
-    github: "https://github.com/wahb11",
-    tech: ["NextJs", "Typescript", "Framer Motion", "Tailwind"],
+      "A production-ready RAG-powered AI assistant that answers user questions based solely on provided website data. Features vector similarity search, hallucination prevention, and a ChatGPT-like interface built with Next.js and Supabase.",
+    github: "https://github.com/wahb11/ai-website-assistant",
+    tech: ["Next.js", "TypeScript", "OpenAI", "Supabase", "pgvector", "Tailwind"],
   },
   {
     title: "Kidney Stone Detection",
