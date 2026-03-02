@@ -1,8 +1,10 @@
 "use client";
 import { AnimatedText, Layout, ParticleContainer } from "@/components";
-import Image from "next/image";
+import { motion } from "framer-motion";
 import Link from "next/link";
 import { LuExternalLink } from "react-icons/lu";
+
+const FramerLink = motion(Link);
 
 export const CTA = () => {
     return (
@@ -11,38 +13,34 @@ export const CTA = () => {
             className="flex items-center w-full min-h-screen text-dark dark:text-light"
         >
             <Layout className="md:!pt-0 sm:pt-16 pt-8">
-                <div className="flex items-center justify-between w-full flex-col lg:flex-row">
+                <div className="flex items-center justify-center w-full">
                     <ParticleContainer />
-                    <div
-                        className="md:w-1/3 w-full shadow-[0_25px_50px_8px_rgba(0,0,0,0.5)] 
-                        rounded-full border-3 border-solid border-gray-900"
-                    >
-                        <Image
-                            src="/images/profile/developer-pic.png"
-                            width={70}
-                            height={100}
-                            alt="Wahb"
-                            className="w-full h-auto rounded-full md:hidden inline-block lg:inline-block"
-                            priority
-                            sizes="(max-width: 768px) 100vw,(max-width:1200px) 50vw, 50vw"
-                        />
-                    </div>
-                    <div className="flex flex-col items-center self-center lg:w-1/2 w-full text-center lg:text-left">
+                    <div className="flex flex-col items-center self-center w-full max-w-3xl text-center">
                         <AnimatedText
                             text="Hi, my name is"
-                            className="!text-left !font-medium sm:!text-base !text-sm"
+                            className="!font-medium sm:!text-base !text-sm"
                         />
                         <AnimatedText
                             text="Muhammad Wahb"
-                            className="xl:!text-6xl lg:!text-left lg:!text-5xl !text-center md:!text-6xl sm:!text-5xl !text-4xl"
+                            className="xl:!text-7xl lg:!text-6xl md:!text-6xl sm:!text-5xl !text-4xl"
                         />
-                        <p className="my-4 md:text-base font-medium sm:text-sm text-xs text-justify">
+                        <motion.p
+                            initial={{ opacity: 0, y: 30 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.8, delay: 1.2, ease: "easeOut" }}
+                            className="my-4 md:text-base font-medium sm:text-sm text-xs text-center max-w-2xl"
+                        >
                             Passionate Full Stack Web Developer with 2+ years of experience building scalable web apps and AI-powered solutions.
                             Skilled in React, Flutter, and full-stack development, with hands-on experience integrating AI and machine learning
                             technologies to create intelligent, data-driven applications.
-                        </p>
-                        <div className="flex items-center lg:self-start mt-2 self-center">
-                            <Link
+                        </motion.p>
+                        <motion.div
+                            initial={{ opacity: 0, y: 30 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.8, delay: 1.6, ease: "easeOut" }}
+                            className="flex items-center mt-2 self-center"
+                        >
+                            <FramerLink
                                 href="/Wahb.pdf"
                                 target={"_blank"}
                                 rel="noopener noreferrer"
@@ -51,21 +49,26 @@ export const CTA = () => {
                                 hover:bg-light hover:text-dark
                                 border-2 border-solid border-transparent hover:border-dark
                                 dark:bg-light dark:text-dark hover:dark:bg-dark hover:dark:text-light 
-                                hover:dark:border-light p-2 px-4 text-base gap-x-2"
+                                hover:dark:border-light p-2 px-4 text-base gap-x-2
+                                transition-all duration-300"
                                 download={true}
+                                whileHover={{ scale: 1.05, y: -2 }}
+                                whileTap={{ scale: 0.95 }}
                             >
                                 Resume
                                 <LuExternalLink size={20} />
-                            </Link>
-                            <Link
+                            </FramerLink>
+                            <FramerLink
                                 href="mailto:Wahbusman@gmail.com"
                                 target={"_blank"}
                                 rel="noopener noreferrer"
                                 className="ml-4 md:text-lg font-medium underline capitalize text-dark dark:text-light text-base"
+                                whileHover={{ scale: 1.05, y: -2 }}
+                                whileTap={{ scale: 0.95 }}
                             >
                                 Contact
-                            </Link>
-                        </div>
+                            </FramerLink>
+                        </motion.div>
                     </div>
                 </div>
             </Layout>

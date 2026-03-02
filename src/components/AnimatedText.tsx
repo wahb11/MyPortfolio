@@ -8,7 +8,7 @@ const quote = {
     animate: {
         opacity: 1,
         transition: {
-            delay: 0.5,
+            delay: 0.3,
             staggerChildren: 0.08,
         },
     },
@@ -23,7 +23,8 @@ const singleWord = {
         opacity: 1,
         y: 0,
         transition: {
-            duration: 1,
+            duration: 0.8,
+            ease: [0.2, 0.65, 0.3, 0.9],
         },
     },
 };
@@ -36,7 +37,8 @@ export const AnimatedText = ({ text, className = "" }: any) => {
             ${className} dark:text-light`}
                 variants={quote}
                 initial="initial"
-                animate="animate"
+                whileInView="animate"
+                viewport={{ once: true, amount: 0.5 }}
             >
                 {text.split(" ").map((word: string, index: number) => (
                     <motion.span

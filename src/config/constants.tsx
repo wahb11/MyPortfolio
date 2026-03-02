@@ -15,14 +15,14 @@ export const FEATURED_PROJECTS = [
     title: "Fear Insight",
     summary:
       "Unlock Hidden Fears, Drive Data-Driven Insights. A full-stack web application built with React and Supabase, featuring data-driven insights, secure payments via Stripe, and a modern UI with TypeScript and Zod validation.",
-    github: "https://github.com/wahb11/fear-insight",
+    github: "https://github.com/wahb11/fear_insight",
     tech: ["React", "TypeScript", "Supabase", "Stripe", "Python", "PostCSS"],
   },
   {
     title: "Weather App",
     summary:
       "A beautiful, modern weather application built with React Native and Expo. Features real-time weather data, dynamic gradient backgrounds based on weather conditions, glassmorphism UI effects, and location-based hourly and 7-day forecasts.",
-    github: "https://github.com/wahb11/weather-app",
+    github: "https://github.com/wahb11/react-native-weather-app",
     tech: ["React Native", "Expo", "TypeScript", "OpenWeatherMap API"],
   },
   {
@@ -33,19 +33,13 @@ export const FEATURED_PROJECTS = [
     tech: ["Next.js", "TypeScript", "OpenAI", "Supabase", "pgvector", "Tailwind"],
   },
   {
-    title: "Kidney Stone Detection",
+    title: "TECHSOL - Tech Solutions Provider",
     summary:
-      "The system will utilize image processing and computer vision techniques to analyze the CT images. The extracted features will be used to train CNN & SVM, to classify the images into positive and Negative.",
-    github: "https://github.com/wahb11/Kidney-Stone-Detection",
-    tech: ["Python", "Gradio"],
+    "A modern, professional corporate website for TECHSOL, a tech solutions provider based in Rawalpindi. Features service listings, filterable project portfolio, contact forms, and smooth scroll animations.",
+    github: "https://github.com/wahb11/techsol-spark",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "shadcn/ui", "Vite"],
   },
-  {
-    title: "Shop Management System",
-    summary:
-      "Users can track inventory and sales records, create employees for product sales, and add,view, update, delete products. This system is developed in C# Windows Form with an MS SQL database.",
-    github: "https://github.com/wahb11/Shop-Management-System",
-    tech: ["C# Win Forms", "MS SQL"],
-  },
+  
 ];
 export const NAV_LINKS = [
   { title: "Home", link: "/" },
