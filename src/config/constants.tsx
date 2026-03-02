@@ -19,11 +19,11 @@ export const FEATURED_PROJECTS = [
     tech: ["NextJs", "Typescript", "Metamask", "Ethereum", "Cloudinary", "IPFS"],
   },
   {
-    title: "Symptoms Sense",
+    title: "Weather App",
     summary:
-      "Our Disease Prediction System uses medical data to personalize your health journey, with AI insights and easy doctor appointment booking for a proactive approach to health.",
-    github: "https://github.com/wahb11",
-    tech: ["NextJs", "LangChain", "OpenAI", "Pinecone", "Typescript", "Cloudinary"],
+      "A beautiful, modern weather application built with React Native and Expo. Features real-time weather data, dynamic gradient backgrounds based on weather conditions, glassmorphism UI effects, and location-based hourly and 7-day forecasts.",
+    github: "https://github.com/wahb11/weather-app",
+    tech: ["React Native", "Expo", "TypeScript", "OpenWeatherMap API"],
   },
   {
     title: "TEDx COMSATS",
